@@ -41,10 +41,15 @@
 - OER 기작 선택에 따라 2 A/cm² 과전압이 **최대 45 mV** 달라진다. 기작은 이산 불확실성 요인이다.
 - 일반적으로 $E[f(P)]\ne f(E[P])$이므로 평균 발전량만 모델에 넣으면 수소 평균이 틀어진다. 보정 크기는 분산과 곡률에 의존한다.
 
+## 두 갈래
+
+작업은 모델 만들기와 검증 실험의 두 갈래로 나눈다. 갈래마다 맡는 문서와 서로 주고받는 자료는 [`docs/00-two-tracks.md`](docs/00-two-tracks.md)에 정리했다. 검증 실험의 [물품 구매목록](docs/05-experiment/07-purchase-list.md)과 [구체적인 방법](docs/05-experiment/08-detailed-procedure.md)은 `docs/05-experiment/`에 있다.
+
 ## 문서 지도
 
 ```
 docs/
+├─ 00-two-tracks.md                두 갈래로 나눈 작업과 주고받는 자료
 ├─ 01-background/                  배경
 │   ├─ 01-power-system.md            전력계통, 재생에너지 과잉 공급, 수용 여유량
 │   └─ 02-surplus-mitigation.md      DR·ESS·IES·P2G, AI 예측
